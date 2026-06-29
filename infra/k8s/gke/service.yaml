@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: intelligent-dinesh-9ea65bb42b-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: intelligent-dinesh-9ea65bb42b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
